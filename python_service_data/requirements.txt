@@ -1,0 +1,13 @@
+Flask
+flask-cors
+yfinance
+pandas
+numpy
+requests
+groq
+python-dotenv
+feedparser
+pnsea
+stealthkit
+scipy
+google-generativeai
